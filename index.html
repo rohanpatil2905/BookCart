@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookCart</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+
+<body>
+
+  <button id="getLocation" class="location-btn">Location</button>
+  <button class="about-btn" id="aboutBtn">About</button>
+
+  <header>
+    <img src="images/logo.png" class="logo">
+    <h1>BookCart</h1>
+    <p>Read beautifully. Discover endlessly.</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Categories</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <main>
+
+    <section>
+
+      <div class="search-container">
+        <input type="text" id="search" placeholder="Search books...">
+      </div>
+
+      <div class="book-grid">
+
+        <!-- 1 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/Harry-Potter-Philosophers-Stone-Rowling/dp/1408855658" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/81q77Q39nEL._SL1500_.jpg">
+            <div class="book-title">Harry Potter and the Philosopher's Stone</div>
+          </a>
+          <div class="book-author">J.K. Rowling</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 2 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/0743273567" target="_blank">
+            <img class="book-cover" src="https://images-na.ssl-images-amazon.com/images/I/81af+MCATTL.jpg">
+            <div class="book-title">The Great Gatsby</div>
+          </a>
+          <div class="book-author">F. Scott Fitzgerald</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 3 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/B01N5AX61W" target="_blank">
+            <img class="book-cover" src="https://images-na.ssl-images-amazon.com/images/I/91bYsX41DVL.jpg">
+            <div class="book-title">Atomic Habits</div>
+          </a>
+          <div class="book-author">James Clear</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 4 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/0061120081" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/81JYG8sqRsL._SL1500_.jpg">
+            <div class="book-title">To Kill a Mockingbird</div>
+          </a>
+          <div class="book-author">Harper Lee</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 5 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/0486415872" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/81b6e-dc41L._SL1500_.jpg">
+            <div class="book-title">Crime and Punishment</div>
+          </a>
+          <div class="book-author">Fyodor Dostoevsky</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 6 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/0544003411" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/7125+5E40JL._SL1500_.jpg">
+            <div class="book-title">The Lord of the Rings</div>
+          </a>
+          <div class="book-author">J.R.R. Tolkien</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 7 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/0441013597" target="_blank">
+            <img class="book-cover popup-img" src="https://m.media-amazon.com/images/I/81DMp7F91LL._SL1500_.jpg">
+            <div class="book-title">Dune</div>
+          </a>
+          <div class="book-author">Frank Herbert</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+
+        <!-- 8 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/0451524934" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/71wANojhEKL._SL1500_.jpg">
+            <div class="book-title">1984</div>
+          </a>
+          <div class="book-author">George Orwell</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 9 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/0062457713" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/71QKQ9mwV7L._SL1500_.jpg">
+            <div class="book-title">The Subtle Art of Not Giving a F*ck</div>
+          </a>
+          <div class="book-author">Mark Manson</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 10 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/0061122416" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/61OuRVln3BL._SL1360_.jpg">
+            <div class="book-title">The Alchemist</div>
+          </a>
+          <div class="book-author">Paulo Coelho</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 11 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/0593135202" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/81zD9kaVW9L._SL1500_.jpg">
+            <div class="book-title">Project Hail Mary</div>
+          </a>
+          <div class="book-author">Andy Weir</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 12 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/0756404746" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/91UzPegYyjL._SL1500_.jpg">
+            <div class="book-title">The Name of the Wind</div>
+          </a>
+          <div class="book-author">Patrick Rothfuss</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 13 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/1101904224" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/71BLt1LP9ML._SL1500_.jpg">
+            <div class="book-title">Dark Matter</div>
+          </a>
+          <div class="book-author">Blake Crouch</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 14 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/076531178X" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/811qBmIYTFL._SY522_.jpg">
+            <div class="book-title">Mistborn: The Final Empire</div>
+          </a>
+          <div class="book-author">Brandon Sanderson</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 15 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/Hyperion-S-F-Masterworks-Dan-Simmons/dp/0575099437" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/61JoRM15EbL._SL1176_.jpg">
+            <div class="book-title">Hyperion</div>
+          </a>
+          <div class="book-author">Dan Simmons</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 16 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/0307588378" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/713e4Yk6brL._SY522_.jpg">
+            <div class="book-title">Gone Girl</div>
+          </a>
+          <div class="book-author">Gillian Flynn</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 17 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/0375842209" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/914cHl9v7oL._SL1500_.jpg">
+            <div class="book-title">The Book Thief</div>
+          </a>
+          <div class="book-author">Markus Zusak</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 18 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/159463193X" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/81LVEH25iJL._SL1500_.jpg">
+            <div class="book-title">The Kite Runner</div>
+          </a>
+          <div class="book-author">Khaled Hosseini</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 19 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/0143126393" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/51o2jY5D4YL._SL1200_.jpg">
+            <div class="book-title">The Shadow of the Wind</div>
+          </a>
+          <div class="book-author">Carlos Ruiz Zafón</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 20 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/0307454541" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/8133MFwkxOL._SL1500_.jpg">
+            <div class="book-title">The Girl with the Dragon Tattoo</div>
+          </a>
+          <div class="book-author">Stieg Larsson</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 21 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/0425274861" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/81jmyKbqU5L._SL1500_.jpg">
+            <div class="book-title">Big Little Lies</div>
+          </a>
+          <div class="book-author">Liane Moriarty</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 22 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/1250301696" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/91lslnZ-btL._SL1500_.jpg">
+            <div class="book-title">The Silent Patient</div>
+          </a>
+          <div class="book-author">Alex Michaelides</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 23 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/1501173219" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/81WY6M9XikL._SL1500_.jpg">
+            <div class="book-title">All the Light We Cannot See</div>
+          </a>
+          <div class="book-author">Anthony Doerr</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 24 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/0670026190" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/71ZNSyHdeTL._SL1200_.jpg">
+            <div class="book-title">A Gentleman in Moscow</div>
+          </a>
+          <div class="book-author">Amor Towles</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 25 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/0312577222" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/914dNZ+lLjL._SL1500_.jpg">
+            <div class="book-title">The Nightingale</div>
+          </a>
+          <div class="book-author">Kristin Hannah</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 26 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/CALLED-FORMAT-Paperback-Backman-Fredrik/dp/1444775812" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/91saO95VziL._SL1500_.jpg">
+            <div class="book-title">A Man Called Ove</div>
+          </a>
+          <div class="book-author">Fredrik Backman</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 27 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/God-Small-Things-Booker-Winner/dp/014302857X" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/818eE0nq4rL._SL1500_.jpg">
+            <div class="book-title">The God of Small Things</div>
+          </a>
+          <div class="book-author">Arundhati Roy</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 28 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/0156027321" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/71wW1coSR0L._SL1500_.jpg">
+            <div class="book-title">Life of Pi</div>
+          </a>
+          <div class="book-author">Yann Martel</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 29 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/038549081X" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/61su39k8NUL._SL1500_.jpg">
+            <div class="book-title">The Handmaid's Tale</div>
+          </a>
+          <div class="book-author">Margaret Atwood</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 30 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/0385333846" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/71Q0c9qf-1L._SL1500_.jpg">
+            <div class="book-title">Slaughterhouse-Five</div>
+          </a>
+          <div class="book-author">Kurt Vonnegut</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 31 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/Sapiens-Humankind-Yuval-Noah-Harari/dp/0099590085" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/713jIoMO3UL._SL1500_.jpg">
+            <div class="book-title">Sapiens</div>
+          </a>
+          <div class="book-author">Yuval Noah Harari</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 32 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/Shutter-Island-Dennis-Lehane/dp/0553820249" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/8163wfxPmlL._SL1500_.jpg">
+            <div class="book-title">Shutter Island</div>
+          </a>
+          <div class="book-author">Dennis Lehane</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 33 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/081298840X" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/61gwba1pQnL._SL1500_.jpg">
+            <div class="book-title">When Breath Becomes Air</div>
+          </a>
+          <div class="book-author">Paul Kalanithi</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 34 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/Into-Wild-Picador-Classic-Book-ebook/dp/B005AV93JI" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/71EW6GswfuL._SL1500_.jpg">
+            <div class="book-title">Into the Wild</div>
+          </a>
+          <div class="book-author">Jon Krakauer</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+        <!-- 35 -->
+        <div class="book-card">
+          <a href="https://www.amazon.in/dp/0307352153" target="_blank">
+            <img class="book-cover" src="https://m.media-amazon.com/images/I/710KQAE6d5L._SL1500_.jpg">
+            <div class="book-title">Quiet</div>
+          </a>
+          <div class="book-author">Susan Cain</div>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+
+      </div>
+
+
+      <div class="see-more-container">
+        <button id="seeMoreBtn" class="see-more-btn">View More Books</button>
+      </div>
+    </section>
+
+    <section>
+      <h2>Browse Categories</h2>
+      <div class="category-strip">
+        <div class="category">Fiction</div>
+        <div class="category">Self-Improvement</div>
+        <div class="category">Technology</div>
+        <div class="category">Biographies</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <form id="contactForm">
+        <label>Name</label>
+        <input id="name">
+        <small class="error" id="nameError"></small>
+
+        <label>Mobile</label>
+        <input id="phone">
+        <small class="error" id="phoneError"></small>
+
+        <label>Email</label>
+        <input id="email">
+        <small class="error" id="emailError"></small>
+
+        <label>Message</label>
+        <textarea id="message"></textarea>
+
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    © 2026 BookCart
+  </footer>
+
+  <div id="map"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+
+</body>
+
+</html>
